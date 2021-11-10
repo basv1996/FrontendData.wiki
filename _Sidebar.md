@@ -2,7 +2,7 @@
 ### Week 1
 * [Maandag](https://github.com/basv1996/FrontendData/wiki/Week-1---Maandag) 
 * [Dinsdag](https://github.com/basv1996/FrontendData/wiki/Week-1---Dinsdag)
-* [Woensdag](https://github.com/basv1996/FunctionalProgramming/wiki/Week-1---Woensdag)  
+* [Woensdag](https://github.com/basv1996/FrontendData/wiki/Week-1---Woensdag)  
 * [Donderdag)](https://github.com/basv1996/FunctionalProgramming/wiki/Week-1---Donderdag)
 * [Vrijdag](https://github.com/basv1996/FunctionalProgramming/wiki/Week-1---Vrijdag)   
 
