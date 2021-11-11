@@ -9,7 +9,7 @@ Mijn idee was om doormiddel van SVG een Micky Mouse poppetje na te maken. Hierbi
 * rect
 * ellipse
 
-[!Micky mouse SVG](https://github.com/basv1996/FrontendData/tree/master/wiki_img/mikckyMouseSVG.png)
+[!Micky mouse SVG](https://github.com/basv1996/FrontendData/blob/master/wiki_img/mickyMouseSVG.png)
 
 ## Code
 
