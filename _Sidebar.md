@@ -15,5 +15,5 @@
 ## Extra Informatie
 * [SVG oefening](https://github.com/basv1996/FrontendData/wiki/SVG-oefening)
 * [Scales](https://github.com/basv1996/FrontendData/wiki/Scales)
-* [Rubric](#)
+* [Rubric](https://github.com/basv1996/FrontendData/wiki/Rubric)
 * [...](#)
