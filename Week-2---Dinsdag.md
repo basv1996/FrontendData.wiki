@@ -4,7 +4,7 @@ Vandaag ben ik verder gegaan met de bar chart. Ik heb het voor elkaar gekregen o
 
 Ik heb het ook voor elkaar gekregen om een a tag met een link toe te voegen aan m'n rect. enige probleem is dat de rect niet klikbaar is
 
-![Bar chart with axes](https://github.com/basv1996/FunctionalProgramming/blob/main/wiki_Img/BarChartWithAxes.png)
+![Bar chart with axes](https://github.com/basv1996/FrontendData/blob/main/wiki_Img/BarChartWithAxes.png)
 
 
 
