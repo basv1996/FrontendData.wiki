@@ -13,7 +13,7 @@
 * [Donderdag)](https://github.com/basv1996/FrontendData/wiki/Week-2---Donderdag)   
 
 ## Extra Informatie
-* [...](#)
+* [SVG oefening](https://github.com/basv1996/FrontendData/wiki/SVG-oefening)
 * [Scales](https://github.com/basv1996/FrontendData/wiki/Scales)
 * [Rubric](#)
 * [...](#)
