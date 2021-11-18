@@ -13,7 +13,7 @@ hey luister we hebben hier data en vul deze elementen in de DOM
 **Exit:** Hij verwijdert de data uit de DOM. Met exit kan je zeggen kijk in de dom en de data punten die overblijven mag je weghalen
 
 
-Append: je voegt een nieuw element toe
+**Append:** je voegt een nieuw element toe
 
 ## transitions
 
